@@ -1,0 +1,6 @@
+/target/
+/.idea/
+/.mvn/local/
+*.iml
+.vscode/
+.DS_Store
